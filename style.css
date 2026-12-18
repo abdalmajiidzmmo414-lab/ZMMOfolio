@@ -126,7 +126,7 @@ html { scroll-behavior: smooth; }
     border: 1px solid rgba(139, 92, 246, 0.3); transition: 0.3s;
 }
 .whatsapp:hover, .e-mail:hover { border-color: #8b5cf6; transform: translateY(-3px); }
-.c-box img { height: 28px; width: 28px; border-radius: 5px; object-fit: cover; }
+.c-box img { height: 28px; width: 28px; border-radius: 5px; object-fit: contain; }
 .c-box a { text-decoration: none; color: #a78bfa; font-size: 16px; font-family: serif; }
 .c-box a p { margin: 0; }
 
